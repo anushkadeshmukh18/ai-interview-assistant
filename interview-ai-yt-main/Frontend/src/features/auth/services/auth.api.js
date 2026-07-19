@@ -2,7 +2,7 @@ import axios from "axios"
 
 
 const api = axios.create({
-    baseURL: "https://ai-interview-assistant-kwpi.onrender.com",
+    baseURL: "https://ai-interview-assistant-1-7r5m.onrender.com",
     withCredentials: false
 })
 
