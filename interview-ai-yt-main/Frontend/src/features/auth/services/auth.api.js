@@ -3,7 +3,7 @@ import axios from "axios"
 
 const api = axios.create({
     baseURL: "https://ai-interview-assistant-kwpi.onrender.com",
-    withCredentials: true
+    withCredentials: false
 })
 
 export async function register({ username, email, password }) {
